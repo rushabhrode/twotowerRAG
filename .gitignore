@@ -1,0 +1,25 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+
+# Node
+ui/ttna-rag-ui/node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# ChromaDB persistent stores
+chroma_dbs/
+*/chroma_dbs/
+
+# Model weights (large)
+models/
+*/models/
+
+# Environment variables
+*.env
+
+# OS files
+.DS_Store

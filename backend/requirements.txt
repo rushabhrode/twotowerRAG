@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+chromadb
+numpy
+torch
+transformers
+groq
+python-dotenv
+pymongo
